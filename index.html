@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Vandaaa 💗</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    min-height:100%;
+    font-family:"Poppins",Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e7,#e4d5ff,#d5f4ff);
+}
+
+/* ================= SCREEN ================= */
+
+.screen{
+    display:none;
+    min-height:100vh;
+    width:100%;
+    padding:25px;
+}
+
+.screen.active{
+    display:flex;
+}
+
+/* ================= PASSWORD ================= */
+
+#passwordPage{
+    justify-content:center;
+    align-items:center;
+}
+
+.password-container{
+    width:95%;
+    max-width:1100px;
+    min-height:650px;
+    background:rgba(255,255,255,.94);
+    border-radius:35px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 25px 70px rgba(90,40,100,.3);
+}
+
+.main-photo{
+    width:50%;
+    position:relative;
+    overflow:hidden;
+}
+
+.main-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.main-photo:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        transparent 45%,
+        rgba(0,0,0,.7)
+    );
+}
+
+.photo-caption{
+    position:absolute;
+    z-index:2;
+    bottom:35px;
+    left:35px;
+    color:white;
+}
+
+.photo-caption h2{
+    font-size:38px;
+}
+
+.photo-caption p{
+    font-size:17px;
+    margin-top:8px;
+}
+
+.password-area{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:40px;
+}
+
+.password-area h1{
+    color:#d63384;
+    text-align:center;
+    font-size:32px;
+}
+
+.password-area p{
+    color:#777;
+    margin:12px 0 25px;
+}
+
+.password-display{
+    width:270px;
+    height:60px;
+    border:2px solid #ff8bbb;
+    background:#fff2f8;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    letter-spacing:10px;
+    margin-bottom:25px;
+}
+
+.keypad{
+    display:grid;
+    grid-template-columns:repeat(3,65px);
+    gap:12px;
+}
+
+.keypad button{
+    width:65px;
+    height:58px;
+    border:0;
+    border-radius:17px;
+    background:#ff8fba;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.keypad button:hover{
+    transform:scale(1.1);
+}
+
+.keypad .clear{
+    background:#777;
+}
+
+.keypad .enter{
+    background:#9b5de5;
+}
+
+/* ================= HEART INTRO ================= */
+
+#heartIntro{
+    position:fixed;
+    inset:0;
+    background:#ffdae9;
+    z-index:9999;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.big-heart{
+    font-size:120px;
+    animation:heartbeat 1s infinite;
+}
+
+#heartIntro h1{
+    color:#d63384;
+    margin-top:20px;
+    font-size:40px;
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.25);
+    }
+}
+
+/* ================= ENVELOPE ================= */
+
+#envelopePage{
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.envelope{
+    width:330px;
+    height:220px;
+    position:relative;
+    cursor:pointer;
+    margin-top:40px;
+}
+
+.envelope-body{
+    position:absolute;
+    inset:0;
+    background:#f4a6c5;
+    border-radius:8px;
+}
+
+.envelope-flap{
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:165px solid transparent;
+    border-right:165px solid transparent;
+    border-top:115px solid #d96a99;
+    transform-origin:top;
+    transition:1s;
+    z-index:3;
+}
+
+.envelope.open .envelope-flap{
+    transform:rotateX(180deg);
+}
+
+.envelope-heart{
+    position:absolute;
+    z-index:5;
+    top:82px;
+    left:137px;
+    font-size:55px;
+}
+
+.envelope-text{
+    margin-top:30px;
+    color:#c21870;
+}
+
+/* ================= LETTER ================= */
+
+#letterPage{
+    justify-content:center;
+    align-items:center;
+}
+
+.letter-paper{
+    width:95%;
+    max-width:800px;
+    min-height:600px;
+    padding:55px;
+    background:#fffdf5;
+    box-shadow:0 20px 60px rgba(0,0,0,.2);
+    border-radius:8px;
+    background-image:
+    repeating-linear-gradient(
+        #fffdf5 0px,
+        #fffdf5 31px,
+        #ead9d9 32px
+    );
+}
+
+.letter-paper h1{
+    text-align:center;
+    color:#c21870;
+    margin-bottom:25px;
+}
+
+.letter-content{
+    font-family:Georgia,serif;
+    font-size:19px;
+    line-height:2;
+    color:#493b43;
+}
+
+.cursor{
+    display:inline-block;
+    width:2px;
+    height:22px;
+    background:#c21870;
+    animation:blink .7s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0;}
+}
+
+.next-button{
+    display:block;
+    margin:30px auto 0;
+    padding:13px 30px;
+    border:none;
+    border-radius:30px;
+    background:#d63384;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* ================= MEMORY ================= */
+
+#momentPage{
+    justify-content:center;
+    align-items:center;
+}
+
+.content{
+    width:100%;
+    max-width:1100px;
+}
+
+.title{
+    text-align:center;
+    color:#c21870;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.polaroid-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+.polaroid{
+    background:white;
+    padding:12px 12px 25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+    cursor:pointer;
+    transition:.4s;
+}
+
+.polaroid:nth-child(even){
+    transform:rotate(2deg);
+}
+
+.polaroid:nth-child(odd){
+    transform:rotate(-2deg);
+}
+
+.polaroid:hover{
+    transform:rotate(0deg) scale(1.07);
+    z-index:5;
+}
+
+.polaroid img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.polaroid p{
+    text-align:center;
+    color:#d63384;
+    font-family:cursive;
+    margin-top:12px;
+}
+
+/* ================= QUESTION ================= */
+
+#questionPage{
+    justify-content:center;
+    align-items:center;
+}
+
+.question-box{
+    width:95%;
+    max-width:750px;
+    background:rgba(255,255,255,.95);
+    padding:45px;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+.question-box h1{
+    color:#c21870;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.option{
+    background:#ffe6f1;
+    padding:17px;
+    margin:12px 0;
+    border-radius:20px;
+    cursor:pointer;
+    border:2px solid transparent;
+    transition:.3s;
+}
+
+.option:hover{
+    transform:scale(1.02);
+}
+
+.option.selected{
+    background:#d63384;
+    color:white;
+    border-color:#9b5de5;
+}
+
+.submit{
+    display:block;
+    margin:30px auto 0;
+    border:0;
+    padding:15px 40px;
+    border-radius:30px;
+    background:#9b5de5;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+/* ================= GIFTS ================= */
+
+#giftPage{
+    justify-content:center;
+    align-items:center;
+}
+
+.gifts{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+
+.gift{
+    width:200px;
+    height:200px;
+    position:relative;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gift:hover{
+    transform:translateY(-15px) rotate(5deg);
+}
+
+.box{
+    position:absolute;
+    bottom:0;
+    width:200px;
+    height:150px;
+    background:#e94f8b;
+    border-radius:10px;
+}
+
+.lid{
+    position:absolute;
+    top:25px;
+    width:220px;
+    height:45px;
+    left:-10px;
+    background:#d63384;
+    border-radius:8px;
+    z-index:2;
+}
+
+.ribbon-v{
+    position:absolute;
+    width:30px;
+    height:150px;
+    background:#ffd166;
+    left:85px;
+    bottom:0;
+    z-index:2;
+}
+
+.ribbon-h{
+    position:absolute;
+    width:200px;
+    height:25px;
+    background:#ffd166;
+    left:0;
+    bottom:60px;
+    z-index:2;
+}
+
+.gift-number{
+    position:absolute;
+    z-index:4;
+    top:70px;
+    left:88px;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* ================= FINAL ================= */
+
+#surprisePage{
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.final-content{
+    position:relative;
+    z-index:10;
+}
+
+.cake{
+    font-size:130px;
+    animation:bounce 1.5s infinite;
+}
+
+.final-content h1{
+    color:#d63384;
+    font-size:60px;
+}
+
+.final-content h2{
+    color:#9b5de5;
+    font-size:38px;
+}
+
+.final-message{
+    max-width:750px;
+    margin:20px auto;
+    color:#555;
+    font-size:20px;
+    line-height:1.8;
+}
+
+.final-button{
+    padding:15px 35px;
+    border:0;
+    border-radius:30px;
+    background:#d63384;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti{
+    position:fixed;
+    top:-30px;
+    z-index:20;
+    animation:fall linear forwards;
+    pointer-events:none;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+    }
+}
+
+/* ================= FIREWORKS ================= */
+
+.firework{
+    position:fixed;
+    font-size:35px;
+    animation:firework 1.5s forwards;
+    z-index:15;
+}
+
+@keyframes firework{
+    0%{
+        transform:scale(.2);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(4);
+        opacity:0;
+    }
+}
+
+/* ================= HEARTS ================= */
+
+.float-heart{
+    position:fixed;
+    bottom:-30px;
+    z-index:5;
+    animation:floatHeart linear forwards;
+}
+
+@keyframes floatHeart{
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:750px){
+
+    .password-container{
+        flex-direction:column;
+    }
+
+    .main-photo,
+    .password-area{
+        width:100%;
+    }
+
+    .main-photo{
+        height:350px;
+    }
+
+    .password-area{
+        padding:30px 15px;
+    }
+
+    .title{
+        font-size:29px;
+    }
+
+    .polaroid-grid{
+        grid-template-columns:1fr;
+    }
+
+    .letter-paper{
+        padding:30px 20px;
+    }
+
+    .letter-content{
+        font-size:17px;
+    }
+
+    .final-content h1{
+        font-size:40px;
+    }
+
+    .final-content h2{
+        font-size:30px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     OPTIONAL MUSIC
+
+     Put music.mp3 in the same folder as this HTML file.
+===================================================== -->
+
+<audio id="birthdayMusic" loop>
+    <source src="her.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- =====================================================
+     HEART INTRO
+===================================================== -->
+
+<div id="heartIntro">
+
+    <div class="big-heart">❤️</div>
+
+    <h1>Password Correct!</h1>
+
+    <p>Something special is opening...</p>
+
+</div>
+
+
+<!-- =====================================================
+     PAGE 1 - PASSWORD
+===================================================== -->
+
+<section id="passwordPage" class="screen active">
+
+    <div class="password-container">
+
+        <div class="main-photo">
+
+            <!-- CHANGE THIS PHOTO -->
+            <img src="C:\Users\mitu\Downloads\m1.jpeg">
+
+            <div class="photo-caption">
+
+                <h2>For My Bestest Friend 💗</h2>
+
+                <p>
+                    A little birthday surprise made especially for you...
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="password-area">
+
+            <h1>
+                Enter The Correct Password 
+            </h1>
+
+            <p>
+                Hint: Your special birthday date 🎂
+            </p>
+
+
+            <div id="passwordDisplay"
+                 class="password-display">
+
+                • • • •
+
+            </div>
+
+
+            <div class="keypad">
+
+                <button onclick="pressKey('1')">1</button>
+                <button onclick="pressKey('2')">2</button>
+                <button onclick="pressKey('3')">3</button>
+
+                <button onclick="pressKey('4')">4</button>
+                <button onclick="pressKey('5')">5</button>
+                <button onclick="pressKey('6')">6</button>
+
+                <button onclick="pressKey('7')">7</button>
+                <button onclick="pressKey('8')">8</button>
+                <button onclick="pressKey('9')">9</button>
+
+                <button class="clear"
+                        onclick="clearPassword()">C</button>
+
+                <button onclick="pressKey('0')">0</button>
+
+                <button class="enter"
+                        onclick="checkPassword()">✓</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 2 - ENVELOPE
+===================================================== -->
+
+<section id="envelopePage" class="screen">
+
+    <h1 class="title">
+        You Unlocked Something Special 💗
+    </h1>
+
+    <p class="subtitle">
+        Tap the envelope...
+    </p>
+
+
+    <div id="envelope"
+         class="envelope"
+         onclick="openEnvelope()">
+
+        <div class="envelope-body"></div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-heart">
+            💌
+        </div>
+
+    </div>
+
+
+    <h2 class="envelope-text">
+        A letter written just for you...
+    </h2>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 3 - LETTER
+===================================================== -->
+
+<section id="letterPage" class="screen">
+
+    <div class="letter-paper">
+
+        <h1>
+            To My Bestest Friend, Jiyaaaa 💌
+        </h1>
+
+        <div id="letterContent"
+             class="letter-content">
+
+        </div>
+
+        <button id="letterNext"
+                class="next-button"
+                style="display:none"
+                onclick="showMoments()">
+
+            Continue to our memories 💕 →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 4 - MEMORIES
+===================================================== -->
+
+<section id="momentPage" class="screen">
+
+    <div class="content">
+
+        <h1 class="title">
+            Select Your Best Moment With Me 💕
+        </h1>
+
+        <p class="subtitle">
+            Double-click a photo to open its secret memory 🥹
+        </p>
+
+
+        <div class="polaroid-grid">
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(1)">
+
+                <img src="m2.jpeg">
+
+                <p>
+                    Our First Memory 🌸
+                </p>
+
+            </div>
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(2)">
+
+                <img src="m3.jpeg">
+
+                <p>
+                    Our Crazy Moments 😂
+                </p>
+
+            </div>
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(3)">
+
+                <img src="m4.jpeg">
+
+                <p>
+                    Forever Us 💕
+                </p>
+
+            </div>
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(4)">
+
+                <img src="m5.jpeg">
+
+                <p>
+                    Best Day Ever ✨
+                </p>
+
+            </div>
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(5)">
+
+                <img src="m6.jpeg">
+
+                <p>
+                    Just Us 🥹
+                </p>
+
+            </div>
+
+
+            <div class="polaroid"
+                 ondblclick="memoryClicked(6)">
+
+                <img src="m7.jpeg">
+
+                <p>
+                    A Memory To Keep ♾️
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 5 - QUESTION
+===================================================== -->
+
+<section id="questionPage" class="screen">
+
+    <div class="question-box">
+
+        <h1>
+            How Do You Feel About Our Friendship? 🥹💕
+        </h1>
+
+
+        <div class="option"
+             onclick="chooseFeeling(this)">
+
+            💗 It's one of the most special things in my life.
+
+        </div>
+
+
+        <div class="option"
+             onclick="chooseFeeling(this)">
+
+            I value our bond a lot and love spending time together.
+
+        </div>
+
+
+        <div class="option"
+             onclick="chooseFeeling(this)">
+
+            😂 We are crazy, but I wouldn't change it.
+
+        </div>
+
+
+        <div class="option"
+             onclick="chooseFeeling(this)">
+
+            ♾️ Best Friends Forever!
+
+        </div>
+
+
+        <button class="submit"
+                onclick="submitFeeling()">
+
+            Submit My Answer 💕
+            
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 6 - GIFTS
+===================================================== -->
+
+<section id="giftPage" class="screen">
+
+    <div class="content">
+
+        <h1 class="title">
+            🎁 Choose Your Birthday Gift 🎁
+        </h1>
+
+        <p class="subtitle">
+            Three mysterious gifts...
+            but only one knows what you need 😏
+        </p>
+
+
+        <div class="gifts">
+
+
+            <div class="gift"
+                 onclick="openGift(1)">
+
+                <div class="lid"></div>
+
+                <div class="box"></div>
+
+                <div class="ribbon-v"></div>
+
+                <div class="ribbon-h"></div>
+
+                <div class="gift-number">
+                    1
+                </div>
+
+            </div>
+
+
+            <div class="gift"
+                 onclick="openGift(2)">
+
+                <div class="lid"></div>
+
+                <div class="box"></div>
+
+                <div class="ribbon-v"></div>
+
+                <div class="ribbon-h"></div>
+
+                <div class="gift-number">
+                    2
+                </div>
+
+            </div>
+
+
+            <div class="gift"
+                 onclick="openGift(3)">
+
+                <div class="lid"></div>
+
+                <div class="box"></div>
+
+                <div class="ribbon-v"></div>
+
+                <div class="ribbon-h"></div>
+
+                <div class="gift-number">
+                    3
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAGE 7 - FINAL SURPRISE
+===================================================== -->
+
+<section id="surprisePage" class="screen">
+
+    <div class="final-content">
+
+        <div class="cake">
+            🎂
+        </div>
+
+
+        <h1>
+            HAPPY BIRTHDAY!
+        </h1>
+
+
+        <h2>
+            My BETTER HALF 💗
+        </h2>
+
+
+        <p class="final-message">
+
+            ✨ YOU FOUND THE SECRET SURPRISE! ✨
+
+            <br><br>
+
+            If I could give you one thing for your birthday,
+            I would give you the ability to see yourself
+            through my eyes.
+
+            <br><br>
+
+            Because then you would finally understand
+            just how incredibly special you are to me. 🥹💕
+
+            <br><br>
+
+            Thank you for being my person...
+
+            <br>
+
+            my secret keeper,
+
+            <br>
+
+            my laughing partner,
+
+            <br>
+
+            my partner in craziness,
+
+            <br>
+
+            and most importantly...
+
+            <br><br>
+
+            <b>
+                MY BESTEST FRIEND. ❤️
+            </b>
+
+            <br><br>
+
+            May we make thousands of crazy,
+            beautiful and unforgettable memories together.
+
+            <br><br>
+
+            <b>
+                HAPPY BIRTHDAY jiyaaaaa 🎂🎉💗
+            </b>
+
+        </p>
+
+
+        <button class="final-button"
+                onclick="ultimateSurprise()">
+
+            One More Surprise 💕
+            
+        </button>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+let password = "";
+
+const correctPassword = "1312";
+
+
+function pressKey(number){
+
+    if(password.length < 4){
+
+        password += number;
+
+        updatePassword();
+
+    }
+
+}
+
+
+function updatePassword(){
+
+    let result = "";
+
+    for(let i=0;i<4;i++){
+
+        if(i < password.length){
+            result += "● ";
+        }else{
+            result += "• ";
+        }
+
+    }
+
+    document.getElementById(
+        "passwordDisplay"
+    ).innerText = result;
+
+}
+
+
+function clearPassword(){
+
+    password = "";
+
+    updatePassword();
+
+}
+
+
+function checkPassword(){
+
+    if(password === correctPassword){
+
+        const intro =
+        document.getElementById("heartIntro");
+
+        intro.style.display = "flex";
+
+        createConfetti();
+
+        setTimeout(()=>{
+
+            intro.style.display = "none";
+
+            showPage("envelopePage");
+
+        },3000);
+
+    }
+
+    else{
+
+        alert(
+            "Oops! Wrong password 😜💗"
+        );
+
+        password="";
+
+        updatePassword();
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGE CHANGE
+===================================================== */
+
+function showPage(id){
+
+    document
+    .querySelectorAll(".screen")
+    .forEach(page=>{
+        page.classList.remove("active");
+    });
+
+    document
+    .getElementById(id)
+    .classList.add("active");
+
+    window.scrollTo(0,0);
+
+}
+
+
+/* =====================================================
+   ENVELOPE
+===================================================== */
+
+function openEnvelope(){
+
+    const envelope =
+    document.getElementById("envelope");
+
+    envelope.classList.add("open");
+
+    setTimeout(()=>{
+
+        showPage("letterPage");
+
+        startTyping();
+
+    },1200);
+
+}
+
+
+/* =====================================================
+   LETTER TYPEWRITER
+===================================================== */
+
+const letterText = `Dear jiyuu ,
+
+Happy Birthday to one of the most amazing and special people in my life. 💗
+
+I honestly don't know how to explain how lucky I feel to have you as my best friend.
+
+From our stupid jokes to our endless conversations, from laughing about absolutely nothing to being there for each other when things aren't perfect...
+
+Every little moment with you has become a memory that I will always treasure.
+
+Some friendships are just friendships.
+
+But ours?
+
+Ours is something I never want to lose. 🥹❤️
+
+You have been there for so many moments, and I hope I can be there for countless more.
+
+I hope this new year of your life brings you happiness, success, love, laughter and everything your heart wishes for.
+
+I hope you achieve every dream you have.
+
+And most importantly...
+
+I hope you never forget how special you are.
+
+No matter how much we grow up, I hope we always remain the same crazy people who can laugh about absolutely nothing. 😂
+
+Thank you for being YOU.
+
+Thank you for being my best friend.
+
+And thank you for making ordinary days feel special.
+
+Happy Birthday once again, Jiyaaaa! 🎂🎉
+
+Here's to us.
+
+Here's to our memories.
+
+Here's to all the crazy things we haven't done yet.
+
+And here's to a friendship that I hope lasts forever. ♾️💕
+
+Forever your best friend ❤️`;
+
+
+let typingStarted=false;
+
+
+function startTyping(){
+
+    if(typingStarted) return;
+
+    typingStarted=true;
+
+    const box =
+    document.getElementById("letterContent");
+
+    let i=0;
+
+    function type(){
+
+        if(i < letterText.length){
+
+            box.innerHTML =
+            letterText.substring(0,i+1)
+            +
+            '<span class="cursor"></span>';
+
+            i++;
+
+            setTimeout(type,25);
+
+        }
+
+        else{
+
+            box.innerHTML = letterText;
+
+            document
+            .getElementById("letterNext")
+            .style.display="block";
+
+        }
+
+    }
+
+    type();
+
+}
+
+
+/* =====================================================
+   MEMORIES
+===================================================== */
+
+function showMoments(){
+
+    showPage("momentPage");
+
+}
+
+
+function memoryClicked(number){
+
+    createHearts();
+
+    setTimeout(()=>{
+
+        showPage("questionPage");
+
+    },1000);
+
+}
+
+
+/* =====================================================
+   QUESTION
+===================================================== */
+
+let feeling="";
+
+
+function chooseFeeling(element){
+
+    document
+    .querySelectorAll(".option")
+    .forEach(x=>{
+        x.classList.remove("selected");
+    });
+
+    element.classList.add("selected");
+
+    feeling=element.innerText;
+
+}
+
+
+function submitFeeling(){
+
+    if(feeling===""){
+
+        alert(
+            "Choose one answer first, bestie! 🥹💕"
+        );
+
+        return;
+
+    }
+
+    createHearts();
+
+    setTimeout(()=>{
+
+        alert(
+            "Awww! I knew our friendship was special! 🥹❤️"
+        );
+
+        showPage("giftPage");
+
+    },700);
+
+}
+
+
+/* =====================================================
+   GIFTS
+===================================================== */
+
+function openGift(number){
+
+    if(number===1){
+
+        showPage("surprisePage");
+
+        document.querySelector(
+            ".final-message"
+        ).innerHTML = `
+
+        🌸 YOU OPENED GIFT NUMBER 1 🌸
+
+        <br><br>
+
+        Your gift is...
+
+        <br><br>
+
+        <b>
+        A LIFETIME SUPPLY OF MEMORIES WITH ME! ❤️
+        </b>
+
+        <br><br>
+
+        Because honestly,
+        I don't think one physical gift
+        could ever be enough.
+
+        <br><br>
+
+        So here's my promise:
+
+        <br><br>
+
+        More laughter.
+        More craziness.
+        More photos.
+        More secrets.
+        More adventures.
+
+        <br><br>
+
+        And a LOT more memories together. ♾️💕
+
+        `;
+
+    }
+
+
+    else if(number===2){
+
+        showPage("surprisePage");
+
+        document.querySelector(
+            ".final-message"
+        ).innerHTML = `
+
+        💌 YOU OPENED GIFT NUMBER 2 💌
+
+        <br><br>
+
+        Your birthday gift is...
+
+        <br><br>
+
+        <b>
+        MY FOREVER FRIENDSHIP. ❤️
+        </b>
+
+        <br><br>
+
+        No expiry date.
+
+        <br>
+
+        No return policy.
+
+        <br>
+
+        No cancellation.
+
+        <br><br>
+
+        Just me annoying you forever. 😂💗
+
+        <br><br>
+
+        Congratulations!
+
+        You are officially stuck with me. ♾️
+
+        `;
+
+    }
+
+
+    else{
+
+        showPage("surprisePage");
+
+        document.querySelector(
+            ".final-message"
+        ).innerHTML = `
+
+        🎉 YOU FOUND THE SECRET GIFT! 🎉
+
+        <br><br>
+
+        You know what your real gift is?
+
+        <br><br>
+
+        <b>
+        YOU. ❤️
+        </b>
+
+        <br><br>
+
+        Because having you as my best friend
+        is already one of the greatest gifts
+        life could have given me.
+
+        <br><br>
+
+        So today isn't just about celebrating
+        your birthday...
+
+        <br><br>
+
+        It's about celebrating the beautiful
+        person you are.
+
+        <br><br>
+
+        HAPPY BIRTHDAY Vanda 🎂💗
+
+        `;
+
+    }
+
+
+    createConfetti();
+
+    createFireworks();
+
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+function createConfetti(){
+
+    const symbols=[
+        "🎉",
+        "✨",
+        "💗",
+        "🎊",
+        "💕",
+        "⭐",
+        "🌸"
+    ];
+
+    for(let i=0;i<80;i++){
+
+        const item =
+        document.createElement("div");
+
+        item.className="confetti";
+
+        item.innerText =
+        symbols[
+            Math.floor(
+                Math.random()*symbols.length
+            )
+        ];
+
+        item.style.left =
+        Math.random()*100+"vw";
+
+        item.style.fontSize =
+        (12+Math.random()*25)+"px";
+
+        item.style.animationDuration =
+        (2+Math.random()*4)+"s";
+
+        document.body.appendChild(item);
+
+        setTimeout(()=>{
+            item.remove();
+        },7000);
+
+    }
+
+}
+
+
+/* =====================================================
+   FIREWORKS
+===================================================== */
+
+function createFireworks(){
+
+    const symbols=[
+        "🎆",
+        "🎇",
+        "✨",
+        "💥"
+    ];
+
+    for(let i=0;i<25;i++){
+
+        setTimeout(()=>{
+
+            const firework =
+            document.createElement("div");
+
+            firework.className="firework";
+
+            firework.innerText =
+            symbols[
+                Math.floor(
+                    Math.random()*symbols.length
+                )
+            ];
+
+            firework.style.left =
+            Math.random()*90+"vw";
+
+            firework.style.top =
+            (10+Math.random()*70)+"vh";
+
+            document.body.appendChild(firework);
+
+            setTimeout(()=>{
+                firework.remove();
+            },1500);
+
+        },i*100);
+
+    }
+
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+function createHearts(){
+
+    for(let i=0;i<40;i++){
+
+        setTimeout(()=>{
+
+            const heart =
+            document.createElement("div");
+
+            heart.className="float-heart";
+
+            heart.innerText=
+            [
+                "❤️",
+                "💗",
+                "💕",
+                "💖",
+                "💓"
+            ][
+                Math.floor(Math.random()*5)
+            ];
+
+            heart.style.left =
+            Math.random()*100+"vw";
+
+            heart.style.fontSize =
+            (15+Math.random()*30)+"px";
+
+            heart.style.animationDuration =
+            (3+Math.random()*5)+"s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(()=>{
+                heart.remove();
+            },8000);
+
+        },i*80);
+
+    }
+
+}
+
+
+/* =====================================================
+   ULTIMATE SURPRISE
+===================================================== */
+
+function ultimateSurprise(){
+
+    createHearts();
+
+    createConfetti();
+
+    createFireworks();
+
+    const music =
+    document.getElementById(
+        "birthdayMusic"
+    );
+
+    music.play().catch(()=>{});
+
+    alert(
+        "One final thing... 💗\n\n" +
+        "No matter where life takes us,\n" +
+        "I hope we always find our way back\n" +
+        "to our crazy friendship. ♾️❤️"
+    );
+
+}
+
+
+/* =====================================================
+   BACKGROUND EFFECT
+===================================================== */
+
+setInterval(()=>{
+
+    const surprise =
+    document.getElementById(
+        "surprisePage"
+    );
+
+    if(
+        surprise.classList.contains("active")
+    ){
+
+        createHearts();
+
+    }
+
+},7000);
+
+</script>
+
+</body>
+</html>
